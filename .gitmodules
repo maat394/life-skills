@@ -1,0 +1,3 @@
+[submodule "techincal-papers"]
+	path = technical-papers
+	url = https://github.com/maat394/technical-papers
